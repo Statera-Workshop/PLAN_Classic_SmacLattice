@@ -1,0 +1,17 @@
+{
+ "name": "rosb_smac_lattice",
+ "group": "NAV_N",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "above the free straight line, at most 5 % invalid paths",
+ "metric": "valid path rate",
+ "value": 1.0,
+ "chance": 0.15,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.002,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-26 08:55",
+ "notes": "Smac State Lattice planner (Macenski et al. 2024), ROS 2 Humble package nav2_smac_planner, 5 cm / 0.5 m Ackermann primitives of the package; 60 problems, 0 paths rejected by the re-check, 0 without a path, median planning time 0.011 s, path / straight distance 1.35; 7 s CPU; seed 777"
+}
